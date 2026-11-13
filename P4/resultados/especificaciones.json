@@ -1,0 +1,12 @@
+{
+  "Plataforma": "Google Colab",
+  "SO": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "Python": "3.13.16",
+  "CPU": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "Núcleos lógicos": 2,
+  "torch": "2.14.1+cu130",
+  "RAM (GB)": 13.6,
+  "GPU": "Tesla T4 (15.6 GB)",
+  "CUDA": "13.0",
+  "ultralytics": "8.4.212"
+}

@@ -1,0 +1,8 @@
+clase,en movimiento,parado,total
+autobus,1,0,1
+bicicleta,1,0,1
+camion,0,8,8
+coche,32,120,152
+moto,3,1,4
+persona,19,17,36
+total,56,146,202

@@ -1,0 +1,2 @@
+Modelo,Precisión,Recall,mAP50,mAP50-95,ms inferencia/img
+YOLO11n,0.858,0.734,0.78,0.452,13.297
