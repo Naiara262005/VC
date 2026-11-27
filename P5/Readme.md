@@ -49,7 +49,6 @@ Como los tiempos cambian mucho de un equipo a otro, indicamos dónde se ha ejecu
 | CPU | Intel Xeon @ 2.10 GHz (2 núcleos lógicos) | Intel Core i7-12700 |
 | RAM | 7.8 GB | 32 GB |
 | GPU | No | No |
-
 | Software | Python 3.13.18, TensorFlow 2.21.0 (Keras 3.15.1), scikit-learn 1.9.1, scikit-image 0.26.0, MediaPipe 0.10.32, OpenCV 5.1.0, DeepFace 0.0.105 | Python 3.13, TensorFlow 2.21.0 (Keras 3.15.1), MediaPipe 1.2.3, OpenCV 5.1.0 |
 
 </div>
