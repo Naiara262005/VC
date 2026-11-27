@@ -33,7 +33,7 @@ Todo lo que genera el cuaderno se guarda en la carpeta `resultados/`, que contie
 </p>
 <br>
 
-
+Para reproducir el trabajo hacen falta dos ficheros que no subimos al repositorio: `fer2013.csv`, de la [competición de Kaggle *Challenges in Representation Learning: Facial Expression Recognition*](https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/data), y `fer2013new.csv`, del [repositorio de FER+ de Microsoft](https://github.com/microsoft/FERPlus), que deben colocarse en `data/fer2013/` y `data/ferplus/` respectivamente.
 
 Además, como el repositorio se comparte, desde el principio decidimos no utilizar imágenes de nuestras propias caras en ninguna fase del trabajo. El modelo se entrena y se evalúa únicamente con FER-2013, las caras prestadas pertenecen a personas que no existen (están generadas por IA) y los prototipos no guardan ninguna imagen.
 
