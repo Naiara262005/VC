@@ -1,0 +1,11 @@
+# Datos de FER-2013 y FER+: no se suben (se descargan de las fuentes del README)
+data/
+
+# FER-2013 en carpetas de imágenes (no la usa el cuaderno y no se puede volver a publicar)
+archive/
+
+# Vídeos grabados para preparar el GIF
+*.mp4
+
+__pycache__/
+.ipynb_checkpoints/
