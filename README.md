@@ -9,6 +9,7 @@ El repositorio está organizado en carpetas individuales para cada entrega:
 * **[P2](./P2)**: Funciones básicas de OpenCV.
 * **[P3](./P3)**: Detección y reconocimiento de formas.
 * **[P4](./P4)**: Detección de vehículos y matrículas.
+* **[P5](./P5)**: Detección y caracterización de caras.
 
 ## Autores
 * [Naiara](https://github.com/Naiara262005)
